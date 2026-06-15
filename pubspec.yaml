@@ -1,0 +1,33 @@
+name: simple_camera_app
+description: A simple Flutter camera app for learning
+publish_to: 'none'
+version: 1.0.0
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  camera: ^0.10.5+9
+  path_provider: ^2.1.2
+  path: ^1.9.0
+  flutter_dotenv: ^6.0.1
+  http: ^1.6.0
+  shared_preferences: ^2.5.3
+  firebase_core: ^4.9.0
+  firebase_messaging: ^16.2.2
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - .env
+dev_dependencies:
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon/app_icon2.jpg"
+  min_sdk_android: 21
